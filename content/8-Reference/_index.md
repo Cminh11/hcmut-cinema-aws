@@ -1,3 +1,11 @@
+---
+title: "Reference"
+date: 2026-07-20
+weight: 8
+chapter: false
+pre: " <b> 8. </b> "
+---
+
 ### References
 
 This section provides the references and project resources used throughout the internship, including the project source code, demonstration materials, and learning resources.

@@ -1,3 +1,11 @@
+---
+title: "Tài liệu tham khảo"
+date: 2026-07-20
+weight: 8
+chapter: false
+pre: " <b> 8. </b> "
+---
+
 ### Tài liệu tham khảo
 
 Phần này cung cấp các tài liệu và nguồn tài nguyên dự án được sử dụng trong suốt quá trình thực tập, bao gồm mã nguồn dự án, video demo và các tài liệu học tập.
