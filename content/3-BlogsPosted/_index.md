@@ -6,10 +6,6 @@ chapter: false
 pre: " <b> 3. </b> "
 ---
 
-<!-- {{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your own report.
-{{% /notice %}} -->
-
 Throughout the **First Cloud AI Journey** internship, our team actively shared technical knowledge with the AWS learning community by publishing three blog posts in the **AWS Study Group** Facebook group.
 
 Each team member contributed one article based on our **HCMUT Cinema** project. Rather than simply introducing AWS services, the blogs focused on practical implementation experiences, cloud-native architecture, and solutions to real-world software engineering challenges encountered during development.

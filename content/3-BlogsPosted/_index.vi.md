@@ -5,11 +5,6 @@ weight: 3
 chapter: false
 pre: " <b> 3. </b> "
 ---
-
-<!-- {{% notice warning %}}
-⚠️ **Note:** The information dưới đây chỉ mang tính tham khảo.
-{{% /notice %}} -->
-
 Trong quá trình tham gia chương trình **First Cloud AI Journey**, nhóm chúng tôi đã tích cực chia sẻ những kiến thức và kinh nghiệm thu được thông qua việc đăng tải ba bài viết kỹ thuật trên cộng đồng **AWS Study Group**.
 
 Mỗi thành viên trong nhóm phụ trách một bài viết, với nội dung xoay quanh quá trình xây dựng dự án **HCMUT Cinema** trên nền tảng Amazon Web Services (AWS). Các bài blog không chỉ giới thiệu các dịch vụ AWS mà còn chia sẻ những kinh nghiệm triển khai thực tế, tư duy thiết kế kiến trúc Cloud-Native cũng như các giải pháp giải quyết những bài toán thường gặp trong quá trình phát triển phần mềm.

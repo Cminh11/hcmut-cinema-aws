@@ -1,6 +1,6 @@
 ---
 title: "Week 3 Worklog"
-date: 2025-06-22
+date: 2026-06-22
 weight: 3
 ---
 
