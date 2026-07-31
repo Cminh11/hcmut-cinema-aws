@@ -21,25 +21,21 @@ A demonstration video showing the project’s main features and deployment is av
 * **Demo Video (Google Drive):** [Demo Workshop](https://drive.google.com/file/d/1BRA68CK4h_CU5k95bLJXEMu5BOlVSGKD/view)
 
 #### Project Deployment
-The project consists of two separate web interfaces deployed on Amazon S3 Static Website Hosting.
+The project is deployed on Amazon S3 Static Website Hosting with a single web interface that includes both customer and administrator functions.
 
-**Customer Portal**  
-The customer interface allows users to:
-* Browse available movies
-* View movie details
-* Select seats
-* Book cinema tickets
+**Website:** [HCMUT Cinema](http://hcmut-cinema-frontend-huypt.s3-website-ap-southeast-1.amazonaws.com/index.html)
 
-**Website:** [HCMUT Cinema](http://hcmut-cinema-frontend-huypt.s3-website-ap-southeast-1.amazonaws.com/#home)
+**Customer Features**
+- Browse available movies
+- View movie details
+- Select seats
+- Book cinema tickets
 
-**Administrator Portal**  
-The administrator interface is used for management operations, including:
-* Manage movie information
-* Add new movies
-* Edit existing movies
-* Delete movies
-
-**Website:** [HCMUT Cinema (Admin)](http://hcmut-cinema-frontend-huypt.s3-website-ap-southeast-1.amazonaws.com/admin.html#admin)
+**Administrator Features**
+- Manage movie information
+- Add new movies
+- Edit existing movies
+- Delete movies
 
 #### Additional References
 Throughout the internship, the following official AWS resources were frequently used for studying, implementation, deployment, and troubleshooting:

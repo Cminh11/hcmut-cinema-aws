@@ -21,25 +21,21 @@ Video demo thể hiện các tính năng chính và quá trình triển khai c�
 * **Video Demo (Google Drive):** [Demo Workshop](https://drive.google.com/file/d/1BRA68CK4h_CU5k95bLJXEMu5BOlVSGKD/view)
 
 #### Triển khai dự án
-Dự án bao gồm hai giao diện web riêng biệt được triển khai trên Amazon S3 Static Website Hosting.
+Dự án được triển khai trên Amazon S3 Static Website Hosting với một giao diện web duy nhất, bao gồm cả chức năng dành cho khách hàng và quản trị viên.
 
-**Cổng khách hàng (Customer Portal)**  
-Giao diện dành cho khách hàng cho phép người dùng:
-* Xem danh sách phim đang chiếu
-* Xem thông tin chi tiết phim
-* Chọn ghế
-* Đặt vé xem phim
+**Website:** [HCMUT Cinema](http://hcmut-cinema-frontend-huypt.s3-website-ap-southeast-1.amazonaws.com/index.html)
 
-**Website:** [HCMUT Cinema](http://hcmut-cinema-frontend-huypt.s3-website-ap-southeast-1.amazonaws.com/#home)
+**Chức năng dành cho khách hàng**
+- Xem danh sách phim đang chiếu
+- Xem thông tin chi tiết phim
+- Chọn ghế
+- Đặt vé xem phim
 
-**Cổng quản trị (Administrator Portal)**  
-Giao diện quản trị được sử dụng cho các thao tác quản lý, bao gồm:
-* Quản lý thông tin phim
-* Thêm phim mới
-* Chỉnh sửa thông tin phim
-* Xóa phim
-
-**Website:** [HCMUT Cinema (Admin)](http://hcmut-cinema-frontend-huypt.s3-website-ap-southeast-1.amazonaws.com/admin.html#admin)
+**Chức năng dành cho quản trị viên**
+- Quản lý thông tin phim
+- Thêm phim mới
+- Chỉnh sửa thông tin phim
+- Xóa phim
 
 #### Tài liệu tham khảo bổ sung
 Trong suốt quá trình thực tập, các tài nguyên chính thức của AWS sau đây đã được sử dụng thường xuyên để học tập, triển khai, phát triển và khắc phục sự cố:
