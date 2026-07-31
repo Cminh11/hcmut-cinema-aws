@@ -4,7 +4,7 @@ date: 2026-06-22
 weight: 3
 ---
 
-**Period:** 22/06/2025 – 28/06/2025
+**Period:** 22/06/2026 – 28/06/2026
 
 ### Week 3 Objectives:
 - Research Cloud-Native architecture.
@@ -15,11 +15,11 @@ weight: 3
 
 | Day         | Task                                                                 | Start Date   | Completion Date | Reference Material |
 |-------------|----------------------------------------------------------------------|--------------|-----------------|--------------------|
-| Monday      | Study Cloud-Native architecture and best practices                   | 23/06/2025   | 23/06/2025      | AWS Architecture Docs |
-| Tuesday     | Analyze HCMUT Cinema project requirements                            | 24/06/2025   | 24/06/2025      | Project documents |
-| Wednesday   | Group discussion: Select suitable AWS services                       | 25/06/2025   | 25/06/2025      | Meeting notes |
-| Thursday    | Research IAM, VPC related to the selected architecture               | 26/06/2025   | 26/06/2025      | AWS IAM & VPC Docs |
-| Friday      | Summarize research results and prepare for architecture design       | 27/06/2025   | 27/06/2025      | Personal notes |
+| Monday      | Study Cloud-Native architecture and best practices                   | 23/06/2026   | 23/06/2026      | AWS Architecture Docs |
+| Tuesday     | Analyze HCMUT Cinema project requirements                            | 24/06/2026   | 24/06/2026      | Project documents |
+| Wednesday   | Group discussion: Select suitable AWS services                       | 25/06/2026   | 25/06/2026      | Meeting notes |
+| Thursday    | Research IAM, VPC related to the selected architecture               | 26/06/2026   | 26/06/2026      | AWS IAM & VPC Docs |
+| Friday      | Summarize research results and prepare for architecture design       | 27/06/2026   | 27/06/2026      | Personal notes |
 
 ### Week 3 Achievements:
 - Understood Cloud-Native concepts and analyzed project requirements.
@@ -34,4 +34,4 @@ weight: 3
 - Define the role of each AWS service.
 
 ---
-*Last updated: 27/06/2025*
+*Last updated: 27/06/2026*

@@ -1,10 +1,9 @@
-```markdown
 ---
 title: "Database Setup (RDS & DynamoDB)"
 date: 2026-07-28
 weight: 4
 chapter: false
-pre: " <b> 5.4 </b> "
+pre: " <b> 5.2 </b> "
 ---
 
 # Thiết lập Cơ sở dữ liệu (Amazon RDS & DynamoDB)

@@ -3,7 +3,7 @@ title: "Database Setup (RDS & DynamoDB)"
 date: 2026-07-28
 weight: 4
 chapter: false
-pre: " <b> 5.4 </b> "
+pre: " <b> 5.2 </b> "
 ---
 
 # Database Setup (Amazon RDS & DynamoDB)

@@ -8,7 +8,7 @@ pre: " <b> 1. </b> "
 
 **Trong trang này**, bạn sẽ tìm thấy nhật ký công việc thực tập của tôi. Tôi đã hoàn thành chương trình trong 8 tuần. Mỗi tuần tôi tập trung học các dịch vụ AWS một cách tiến triển, từ khái niệm cơ bản đến thực hành hands-on, phát triển dự án nhóm và hoàn thiện báo cáo cuối kỳ.
 
-**Tuần 1:** [Làm quen với AWS Free Tier 2025 và các dịch vụ cơ bản](1.1-week1/)  
+**Tuần 1:** [Làm quen với AWS Free Tier 2026 và các dịch vụ cơ bản](1.1-week1/)  
 
 **Tuần 2:** [Hoàn thành 5 nhiệm vụ nhận đủ $200 credit và thực hành các dịch vụ cốt lõi](1.2-week2/)  
 

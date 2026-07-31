@@ -6,11 +6,7 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-<!-- {{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report.
-{{% /notice %}} -->
-
-Participating in the **First Cloud AI Journey** program has been a valuable learning experience for me. As a Computer Science student with limited experience in cloud computing, I had the opportunity to explore AWS technologies, participate in technical sharing sessions, and apply cloud services through a practical team project.
+Participating in the **First Cloud AI Journey** program has been a valuable learning experience for me. As a Computer Engineering student with limited experience in cloud computing, I had the opportunity to explore AWS technologies, participate in technical sharing sessions, and apply cloud services through a practical team project.
 
 Throughout the internship, I not only learned new technical knowledge but also gained a better understanding of teamwork, technical documentation, and real-world software development processes.
 

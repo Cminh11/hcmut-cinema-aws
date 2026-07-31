@@ -1,6 +1,6 @@
 ---
 title: "Hướng dẫn Triển khai (Workshop)"
-date: 2024-07-23
+date: 2026-07-23
 weight: 5
 chapter: false
 pre: " <b> 5. </b> "
@@ -15,9 +15,9 @@ Quá trình triển khai sẽ mô phỏng lại một môi trường Production 
 ### Nội dung các phần:
 
 1. [Tổng quan Kiến trúc Hệ thống](5.1-Architecture-Overview/)
-2. [Triển khai Backend (Amazon EC2)](5.2-Deploy-EC2-Backend/)
-3. [Triển khai Frontend (Amazon S3)](5.3-Deploy-S3-Frontend/)
-4. [Thiết lập Database (Amazon RDS & DynamoDB)](5.4-Database-RDS-DynamoDB/)
+2. [Thiết lập Database (Amazon RDS & DynamoDB)](5.2-Database-RDS-DynamoDB/)
+3. [Triển khai Frontend (Amazon S3)](5.3-Deploy-S3-Frontend-and-IAM/)
+4. [Triển khai Backend (Amazon EC2)](5.4-Deploy-EC2-Backend/)
 5. [Dọn dẹp tài nguyên](5.5-Cleanup)
 
 ---

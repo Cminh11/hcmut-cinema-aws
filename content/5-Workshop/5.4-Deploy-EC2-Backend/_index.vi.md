@@ -1,10 +1,9 @@
-```markdown
 ---
 title: "Backend Deployment (EC2 & SES)"
 date: 2026-07-28
 weight: 2
 chapter: false
-pre: " <b> 5.2 </b> "
+pre: " <b> 5.4 </b> "
 ---
 
 # Triển khai Backend API & Dịch vụ Email (EC2 & SES)
@@ -53,7 +52,7 @@ Amazon EC2 đóng vai trò là trái tim của hệ thống Backend, cung cấp 
 scp -i hcmutkey.pem -o StrictHostKeyChecking=no -r backend/routes backend/config backend/server.js backend/package.json backend/.env ubuntu@<EC2_IP>:/home/ubuntu/backend/
 ```
 
-![Terminal screenshot of SCP file upload](5.4.6jpgg)
+![Terminal screenshot of SCP file upload](5.4.6.jpg)
 
 **Bước 7:** Sử dụng lệnh `ssh` để đăng nhập trực tiếp vào server EC2:
 

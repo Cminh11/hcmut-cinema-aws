@@ -1,14 +1,10 @@
 ---
 title: "Tự đánh giá"
-date: 2024-01-01
+date: 2026-07-30
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
 ---
-
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
 Trong quá trình tham gia chương trình **First Cloud AI Journey** tại **Amazon Web Services Việt Nam**, tôi đã có cơ hội tìm hiểu các kiến thức về điện toán đám mây, tham gia các buổi chia sẻ kỹ thuật và áp dụng các dịch vụ AWS vào việc phát triển một ứng dụng theo kiến trúc cloud-native.
 

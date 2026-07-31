@@ -4,7 +4,7 @@ date: 2026-07-20
 weight: 7
 ---
 
-**Thời gian:** 20/07/2025 – 26/07/2025
+**Thời gian:** 20/07/2026 – 26/07/2026
 
 ### Mục tiêu tuần 7:
 - Chia sẻ kiến thức kỹ thuật với cộng đồng.
@@ -15,11 +15,11 @@ weight: 7
 
 | Ngày          | Task                                                                 | Start Date   | Completion Date | Nguồn tài liệu |
 |---------------|----------------------------------------------------------------------|--------------|-----------------|---------------|
-| Thứ Hai       | Chuẩn bị nội dung blog / bài chia sẻ kỹ thuật                        | 21/07/2025   | 21/07/2025      | Ghi chép cá nhân |
-| Thứ Ba        | Hoàn thiện và đăng nội dung chia sẻ kiến thức                        | 22/07/2025   | 22/07/2025      | AWS Study Group |
-| Thứ Tư        | Tham gia Enterprise Meeting                                          | 23/07/2025   | 23/07/2025      | Ghi chép cuộc họp |
-| Thứ Năm       | Tổng hợp nội dung Enterprise Meeting và các điểm quan trọng          | 24/07/2025   | 24/07/2025      | Ghi chép cuộc họp |
-| Thứ Sáu       | Cập nhật tài liệu dự án dựa trên feedback và kiến thức mới           | 25/07/2025   | 25/07/2025      | Tài liệu nhóm |
+| Thứ Hai       | Chuẩn bị nội dung blog / bài chia sẻ kỹ thuật                        | 21/07/2026   | 21/07/2026      | Ghi chép cá nhân |
+| Thứ Ba        | Hoàn thiện và đăng nội dung chia sẻ kiến thức                        | 22/07/2026   | 22/07/2026      | AWS Study Group |
+| Thứ Tư        | Tham gia Enterprise Meeting                                          | 23/07/2026   | 23/07/2026      | Ghi chép cuộc họp |
+| Thứ Năm       | Tổng hợp nội dung Enterprise Meeting và các điểm quan trọng          | 24/07/2026   | 24/07/2026      | Ghi chép cuộc họp |
+| Thứ Sáu       | Cập nhật tài liệu dự án dựa trên feedback và kiến thức mới           | 25/07/2026   | 25/07/2026      | Tài liệu nhóm |
 
 ### Kết quả đạt được tuần 7:
 - Hoàn thành chuẩn bị và chia sẻ kiến thức kỹ thuật.
@@ -34,4 +34,4 @@ weight: 7
 - Chuẩn bị toàn bộ tài liệu hỗ trợ để nộp.
 
 ---
-*Cập nhật lần cuối: 25/07/2025*
+*Cập nhật lần cuối: 25/07/2026*

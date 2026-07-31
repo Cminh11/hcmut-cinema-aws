@@ -8,7 +8,7 @@ pre: " <b> 1. </b> "
 
 **On this page**, you will find my internship worklog. I completed the program over 8 weeks. Each week I focused on learning AWS services progressively, from basic concepts to hands-on practice, group project development, and final report preparation.
 
-**Week 1:** [Getting familiar with AWS Free Tier 2025 and basic services](1.1-week1/)  
+**Week 1:** [Getting familiar with AWS Free Tier 2026 and basic services](1.1-week1/)  
 
 **Week 2:** [Completing 5 tasks to earn full $200 credit and hands-on practice with core services](1.2-week2/)  
 

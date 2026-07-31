@@ -3,7 +3,7 @@ title: "Backend Deployment (EC2 & SES)"
 date: 2026-07-28
 weight: 2
 chapter: false
-pre: " <b> 5.2 </b> "
+pre: " <b> 5.4 </b> "
 ---
 
 # Backend API & Email Service Deployment (EC2 & SES)

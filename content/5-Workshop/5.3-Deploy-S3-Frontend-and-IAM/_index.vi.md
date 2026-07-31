@@ -1,4 +1,3 @@
-```markdown
 ---
 title: "Frontend Deployment (Amazon S3)"
 date: 2026-07-28

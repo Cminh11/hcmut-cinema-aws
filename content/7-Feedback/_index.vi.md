@@ -6,11 +6,7 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-<!-- {{% notice warning %}}
-⚠️ **Lưu ý:** Nội dung dưới đây chỉ mang tính chất tham khảo, vui lòng **không sao chép nguyên văn** vào báo cáo của bạn.
-{{% /notice %}} -->
-
-Việc tham gia chương trình **First Cloud AI Journey** là một trải nghiệm học tập rất ý nghĩa đối với tôi. Là một sinh viên ngành Khoa học Máy tính với nền tảng còn hạn chế về Cloud Computing, tôi đã có cơ hội tiếp cận các công nghệ của AWS, tham gia các buổi chia sẻ kỹ thuật và áp dụng những kiến thức đã học thông qua một dự án thực tế theo nhóm.
+Việc tham gia chương trình **First Cloud AI Journey** là một trải nghiệm học tập rất ý nghĩa đối với tôi. Là một sinh viên ngành Kỹ thuật Máy tính với nền tảng còn hạn chế về Cloud Computing, tôi đã có cơ hội tiếp cận các công nghệ của AWS, tham gia các buổi chia sẻ kỹ thuật và áp dụng những kiến thức đã học thông qua một dự án thực tế theo nhóm.
 
 Trong suốt quá trình thực tập, tôi không chỉ học thêm nhiều kiến thức chuyên môn mà còn hiểu rõ hơn về kỹ năng làm việc nhóm, cách xây dựng tài liệu kỹ thuật cũng như quy trình phát triển phần mềm trong môi trường thực tế.
 

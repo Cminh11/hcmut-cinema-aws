@@ -4,7 +4,7 @@ date: 2026-07-13
 weight: 6
 ---
 
-**Period:** 13/07/2025 – 19/07/2025
+**Period:** 13/07/2026 – 19/07/2026
 
 ### Week 6 Objectives:
 - Review the HCMUT Cinema project architecture and progress.
@@ -15,11 +15,11 @@ weight: 6
 
 | Day         | Task                                                                 | Start Date   | Completion Date | Reference Material |
 |-------------|----------------------------------------------------------------------|--------------|-----------------|--------------------|
-| Monday      | Review system architecture and current project status                | 14/07/2025   | 14/07/2025      | Architecture docs |
-| Tuesday     | Summarize knowledge of S3, EC2, RDS, DynamoDB, SES                   | 15/07/2025   | 15/07/2025      | AWS Service Docs |
-| Wednesday   | Group meeting: Review progress and update documents                  | 16/07/2025   | 16/07/2025      | Meeting notes |
-| Thursday    | Write and refine technical documentation                             | 17/07/2025   | 17/07/2025      | Group documents |
-| Friday      | Organize materials and prepare for knowledge sharing                 | 18/07/2025   | 18/07/2025      | Personal notes |
+| Monday      | Review system architecture and current project status                | 14/07/2026   | 14/07/2026      | Architecture docs |
+| Tuesday     | Summarize knowledge of S3, EC2, RDS, DynamoDB, SES                   | 15/07/2026   | 15/07/2026      | AWS Service Docs |
+| Wednesday   | Group meeting: Review progress and update documents                  | 16/07/2026   | 16/07/2026      | Meeting notes |
+| Thursday    | Write and refine technical documentation                             | 17/07/2026   | 17/07/2026      | Group documents |
+| Friday      | Organize materials and prepare for knowledge sharing                 | 18/07/2026   | 18/07/2026      | Personal notes |
 
 ### Week 6 Achievements:
 - Completed a thorough review of the project architecture.
@@ -34,4 +34,4 @@ weight: 6
 - Participate in Enterprise Meeting.
 
 ---
-*Last updated: 18/07/2025*
+*Last updated: 18/07/2026*
