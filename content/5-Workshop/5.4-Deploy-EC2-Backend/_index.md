@@ -26,7 +26,7 @@ Amazon EC2 serves as the heart of the Backend system, providing the computing po
 
 ![Step 1](5.4.1.png)
 
-**Step 2:** Enter a name for your server (e.g., `HCMUT-Cinema-Backend-Server`). Under **Application and OS Images**, select **Ubunbtu**, then select **Ubuntu Server 24.04 LTS**.
+**Step 2:** Enter a name for your server (e.g., `HCMUT-Cinema-Backend-Server`). Under **Application and OS Images**, select **Ubuntu**, then select **Ubuntu Server 24.04 LTS**.
 
 ![Step 2](5.4.2.jpg)
 

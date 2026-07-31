@@ -106,7 +106,7 @@ Search and select the policy **`AmazonS3FullAccess`** (or a more restricted cust
 ![Step 12](5.3.15.jpg)
 
 **Step 13:** Copy the **Access Key ID** and **Secret Access Key**, or download the .csv file.
-These value will become in handy later.
+ These values will come in handy later.
 
 Important:
 Save the Secret Access Key immediately. You will not be able to view it again.
