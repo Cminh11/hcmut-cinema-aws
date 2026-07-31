@@ -14,7 +14,7 @@ chapter: false
 
 &emsp; **Phone Number:** 0968325177
 
-&emsp; **Email:** huynhchanhminh.minh@gmail.com
+&emsp; **Email:** minh.huynhvn29@hcmut.edu.vn
 
 &emsp; **University:** Ho Chi Minh City University of Technology
 

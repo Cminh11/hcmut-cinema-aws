@@ -11,7 +11,7 @@ chapter: false
 
 &emsp; **Số điện thoại:** 0968325177
 
-&emsp; **Email:** huynhchanhminh.minh@gmail.com
+&emsp; **Email:** minh.huynhvn29@hcmut.edu.vn
 
 &emsp; **Trường:** Đại học Bách Khoa Tp.HCM
 
